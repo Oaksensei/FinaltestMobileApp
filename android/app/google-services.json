@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "763164911195",
+    "project_id": "election-watch-9c69d",
+    "storage_bucket": "election-watch-9c69d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:763164911195:android:75ee2f9be59ca337cb817e",
+        "android_client_info": {
+          "package_name": "com.example.finaltest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuRuekyh6aKF8tueHh1j5ygMzKhFmZOis"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
